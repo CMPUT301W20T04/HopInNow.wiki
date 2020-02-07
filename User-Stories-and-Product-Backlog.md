@@ -1,5 +1,5 @@
-story point: used for estimating the difficulty of implementing a given user story
-risk level: risk of implementation error, app crashing 
+* story point: used for estimating the difficulty of implementing a given user story
+* risk level: risk of implementation error, app crashing 
 
 | ID | Complete User Story | Story Points | Risk Level |
 | --- | --- | --- | --- |
