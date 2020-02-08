@@ -1,1 +1,1 @@
-https://github.com/CMPUT301W20T04/HopInNow/blob/master/UI%20Design.png
+![](https://github.com/CMPUT301W20T04/HopInNow/blob/master/UI%20Design.png)
