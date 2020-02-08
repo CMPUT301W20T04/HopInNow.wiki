@@ -1,1 +1,1 @@
-Stage 2 Preparation:
+https://github.com/CMPUT301W20T04/HopInNow/blob/master/UI%20Design.pdf
