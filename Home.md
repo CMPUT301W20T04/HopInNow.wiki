@@ -12,3 +12,4 @@
 2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T04/HopInNow/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 3. [Object-Oriented Analysis](https://github.com/CMPUT301W20T04/HopInNow/wiki/UML)
 4. [Glossary and Information Sources](https://github.com/CMPUT301W20T04/HopInNow/wiki/Glossary)
+5. [LICENCE](https://github.com/CMPUT301W20T04/HopInNow/wiki/LICENCE)
