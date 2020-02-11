@@ -1,8 +1,9 @@
 ##  Terminology
 | Term | Description | 
 | --- | --- |
+| Account | A collection of User-centric data, primarily accessed by User email. |
 | Driver | A mode of User that is allowed to browse and accept Requests, and scan Rider’s QR-Bucks for accepting Payment.  | 
- | Estimated Cost | A suggested value trade for the Request, determined by the Pick-Up point and Drop-Off point pinned by the Rider.  | 
+ | Estimated Fare | A suggested value trade for the Request, determined by the Pick-Up point and Drop-Off point pinned by the Rider.  | 
 | Car | A vehicle that is registered by the Driver, used to complete Rides for Riders. |
 | Car Model | A specific product within the Make of the Car. |
 | Car Make | A specific brand of the Car. |
@@ -12,6 +13,7 @@
 | Location | A geographical data point on the Map. | 
 | Log In | The process of verifying User identity and allowing access to User-specific information and way of interactions. | 
 | Map | An interactive visual geo-locator that allows Rider to pin Locations and Drivers to view Locations.  | 
+| Menu | Allows Users to access his/her Profile and Trip List. |
 | Password | Each User can create his/her own confidential string of characters or integers corresponding to the User email to use the app. |
 | Phone Number | A set of integers that allows User to reach other User by phone. |
 | Payment | The value trade offered by Rider in exchange for a Ride by Driver. | 
@@ -31,5 +33,26 @@
 ## Lists
 | List | Description | 
 | --- | ---  | 
-| My Trips List | A list of all the trips that a driver or a rider has completed. Note, an account has two modes, hence, each account has two associated "my trips" list corresponding to each mode. |
+| Trip List | A list of all the trips that a driver or a rider has completed. Note, an account has two modes, hence, each account has two associated "my trips" list corresponding to each mode. |
 | Available Request List | A list of all the available requests that are currently waiting to be accepted by Drivers. Note, this list can only be accessed by Driver.  |
+
+##  Views
+| View | Description | 
+| --- | --- |
+| Rider View | This screen is the landing page for Rider mode and allows Rider to request Rides and access Menu. |
+| Driver View | This screen is the landing page for Driver mode and allows Driver to initiate browsing of current active Requests. |
+| Login Signup View | This screen allows User to login to the app or initiate signing up of a new User. |
+| Trip Detail View | This screen displays the full information of a completed Trip, in case if User wants to retrieve or review past Trips. |
+| Trip List View | This screen displays the full list of Trips that have been completed by the User. |
+
+
+##  Pop Ups
+| Pop Up | Description | 
+| --- | --- |
+| Chat Fragment | This screen allows Rider and Driver to communicate real-time in a text format. |
+| Payment Fragment | This screen allows User pop up a QR-Bucks for Payment, including Tips. |
+| Rating Fragment | This screen allows Rider to input a Rating of Driver for a particular Request. |
+| My Profile Fragment | This screen allows User to edit his/her current Profile and update it. |
+| Scanner Fragment | This screen allows Driver to scan the QR-Bucks presented by the Rider upon reaching the Drop-Off Location. |
+| Signup Fragment | This screen allows User create a new Account. It allows User to add his/her information, such as Username, Password, Phone Number, etc. |
+
