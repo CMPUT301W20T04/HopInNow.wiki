@@ -11,6 +11,6 @@
 1. [User Stories and Product Backlog](https://github.com/CMPUT301W20T04/HopInNow/wiki/User-Stories-and-Product-Backlog)
 2. [User Interface Mockups](https://github.com/CMPUT301W20T04/HopInNow/wiki/User-Interface-Mockups)
 3. [Storyboard Sequence](https://github.com/CMPUT301W20T04/HopInNow/wiki/Storyboard-Sequence)
-4. [Object-Oriented Analysis](https://github.com/CMPUT301W20T04/HopInNow/wiki/UML)
+4. [Object-Oriented Analysis](https://github.com/CMPUT301W20T04/HopInNow/wiki/UML-Diagram)
 5. [Glossary and Information Sources](https://github.com/CMPUT301W20T04/HopInNow/wiki/Glossary)
 6. [LICENCE](https://github.com/CMPUT301W20T04/HopInNow/wiki/LICENCE)
