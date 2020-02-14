@@ -7,6 +7,9 @@
 * Zhouhen He - Franky
 * Zhiqi Zhou - Peter
 
+**Meeting Minutes**
+(https://github.com/CMPUT301W20T04/HopInNow/wiki/Meeting-Minutes)
+
 **Project Part 2 Deliverables:**
 1. [User Stories and Product Backlog](https://github.com/CMPUT301W20T04/HopInNow/wiki/User-Stories-and-Product-Backlog)
 2. [User Interface Mockups](https://github.com/CMPUT301W20T04/HopInNow/wiki/User-Interface-Mockups)
