@@ -7,6 +7,7 @@
 * Zhouhen He - Franky
 * Zhiqi Zhou - Peter
 
+**Meeting Notes**
 [Meeting Minutes](https://github.com/CMPUT301W20T04/HopInNow/wiki/Meeting-Minutes)
 
 **Project Part 2 Deliverables:**
