@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W20T04/HopInNow/blob/master/StoryBoard%20Sequence.png)
+![](https://github.com/CMPUT301W20T04/HopInNow/blob/master/Storyboard%20Sequence.png)
