@@ -1,0 +1,1 @@
+Weekly meeting recorded by Google Spreadsheat [here](https://docs.google.com/spreadsheets/d/1sVsKI4a7OZQa6m8Qp_OlinGD7EPUNUWSkn7TlQ44bXs/edit#gid=0). 
