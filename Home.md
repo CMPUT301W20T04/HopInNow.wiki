@@ -4,7 +4,7 @@
 * Tianyu Bai - Viola
 * Qianxi Li - Leon
 * Hongru Qi - Michael
-* Zhouhen He - Franky
+* Zhouheng He - Franky
 * Zhiqi Zhou - Peter
 
 **Meeting Notes**
