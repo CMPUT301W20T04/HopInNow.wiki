@@ -25,3 +25,5 @@
 
 **Project Part 3 Deliverables:**
 1. [Object-Oriented Analysis](https://github.com/CMPUT301W20T04/HopInNow/blob/master/UML2.pdf)
+2. [User Interface Mockups](https://github.com/CMPUT301W20T04/HopInNow/blob/master/StoryBoard.pdf)
+3. [Storyboard Sequence](https://github.com/CMPUT301W20T04/HopInNow/blob/master/Sequence.pdf)
