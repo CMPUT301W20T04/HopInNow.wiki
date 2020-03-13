@@ -17,7 +17,7 @@
 | US 02.01.01 | As a rider or driver, I want to see the status of a request that I am involved in so that I know what actions should I be taking.  | 1 | Low | Complete* | 
 | US 03.01.01 | As a user, I want a profile with a unique username and my contact information so that other users can recognize or reach me. | 1 | Low | Complete* |
 | US 03.02.01 | As a user, I want to edit the contact information in my profile so that I can update my most up-to-date information. | 1 | Low | Complete | 
-| US 03.03.01 | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information so that I can reach the user belonging to that username. | 1 | Low | Complete* | 
+| US 03.03.01 | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information so that I can reach the user belonging to that username. | 1 | Low | In Progress | 
 | US 04.01.01 | As a driver, I want to browse and search for open requests by geo-location so that I know my approximate distance to each request to help make my decision on ride offering. | 5 | High | To do | 
 | US 05.01.01 | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion so that I can offer my ride to a request that has a satisfying offering. | 2 | Low | Complete* | 
 | US 05.02.01 | As a driver, I want to view the current active request so that I know the locations of the request. | 3 | Medium | Complete | 
