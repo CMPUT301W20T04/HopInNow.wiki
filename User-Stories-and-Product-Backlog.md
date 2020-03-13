@@ -1,5 +1,6 @@
 * story point: used for estimating the difficulty/effort of implementing a given user story (follows fibonacci: 1,2,3,5,8,13,20,etc.)
 * risk level: risk of implementation error, app crashing 
+* Complete*: completed without fire base
 
 | ID | Complete User Story | Story Points | Risk Level | Completion Status |
 | --- | --- | --- | --- | --- |
@@ -7,7 +8,7 @@
 | US 01.02.01 | As a rider, I want to see current request I have open so that my user experiences can be increased. | 5  | High | Complete |
 | US 01.03.01 | As a rider, I want to be notified if my request is accepted so that I know a driver is available to offer me a ride. | 3 | Medium | To Do |
 | US 01.04.01 | As a rider, I want to cancel requests so that I have the option of withdrawal if I changed my mind. | 1 | Low | Complete* |
-| US 01.05.01 | As a rider, I want to be able to phone or email the driver who accepted a request if I have special instruction with regard to my request. | 5 | High | Complete without fire base | 
+| US 01.05.01 | As a rider, I want to be able to phone or email the driver who accepted a request if I have special instruction with regard to my request. | 5 | High | Complete* | 
 | US 01.06.01 | As a rider, I want an estimate of a fair fare to offer to drivers so that I can complete the request with reasonable offering, and I should be able to offer so that I can give gratuity if I am very satisfied with the driver. | 3 | Medium | To Do |
 | US 01.07.01 | As a rider, I want to confirm the completion of a request and enable payment so that I can complete the ride after reaching my destination. | 2 | Low | Complete*|
 | US 01.08.01 | As a rider, I want to cancel a ride before the rider picks me up so that I have the option of withdrawal if I changed my mind. | 1 | Low | Complete* |
@@ -21,7 +22,7 @@
 | US 05.01.01 | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion so that I can offer my ride to a request that has a satisfying offering. | 2 | Low | Complete* | 
 | US 05.02.01 | As a driver, I want to view the current active request so that I know the locations of the request. | 3 | Medium | Complete | 
 | US 05.03.01 | As a driver, I want to be notified if my ride offer was accepted so that I can get ready to pick the rider up. | 1 | Low | To Do | 
-| US 06.01.01 | As a driver, I want to see requests that I already accepted so that I can still view the information regarding the request even if I lost my WiFi signal. | 2 | Medium | Complete* | 
+| US 06.01.01 | As a driver, I want to see requests that I already accepted so that I can still view the information regarding the request even if I lost my WiFi signal. | 2 | Medium | In Progress | 
 | US 06.02.01 | As a rider, I want to see the current request so that I can still view the information regarding my request even if I lost my WiFi signal. | 2 | Medium | To do | 
 | US 07.01.01 | As a rider, I want to specify a start and end geo-locations on a map for a request so that the driver knows where to pick me up and drop me off. | 5 | High | To Do |
 | US 07.02.01 | As a driver, I want to view start and end geo-locations on a map for a request so that I know where to pick the rider up and drop the rider off. | 5 | High | To Do | 
