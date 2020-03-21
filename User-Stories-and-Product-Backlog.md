@@ -2,8 +2,8 @@
 * risk level: risk of implementation error, app crashing 
 * Complete*: completed without fire base
 
-| ID | Complete User Story | Story Points | Risk Level | Completion Status |
-| --- | --- | --- | --- | --- |
+| ID | Complete User Story | Story Points | Risk Level | Completion Status | Contributed By |
+| --- | --- | --- | --- | --- | --- |
 | US 01.01.01 | As a rider, I want to request rides between two locations so that I can provide information on both pick up and drop off driver for potential drivers. | 8 | High | Complete |
 | US 01.02.01 | As a rider, I want to see current request I have open so that my user experiences can be increased. | 5  | High | Complete |
 | US 01.03.01 | As a rider, I want to be notified if my request is accepted so that I know a driver is available to offer me a ride. | 3 | Medium | Complete |
