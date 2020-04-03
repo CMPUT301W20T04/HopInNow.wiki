@@ -8,7 +8,7 @@
 | US 01.02.01 | As a rider, I want to see current request I have open so that my user experiences can be increased. | 5  | High | Complete | Viola Shway |
 | US 01.03.01 | As a rider, I want to be notified if my request is accepted so that I know a driver is available to offer me a ride. | 3 | Medium | Complete | Viola Shway |
 | US 01.04.01 | As a rider, I want to cancel requests so that I have the option of withdrawal if I changed my mind. | 1 | Low | Complete | Viola Franky Shway|
-| US 01.05.01 | As a rider, I want to be able to phone or email the driver who accepted a request if I have special instruction with regard to my request. | 5 | High | Complete | 
+| US 01.05.01 | As a rider, I want to be able to phone or email the driver who accepted a request if I have special instruction with regard to my request. | 5 | High | Complete | Viola |
 | US 01.06.01 | As a rider, I want an estimate of a fair fare to offer to drivers so that I can complete the request with reasonable offering, and I should be able to offer so that I can give gratuity if I am very satisfied with the driver. | 3 | Medium | Complete | Viola Shway|
 | US 01.07.01 | As a rider, I want to confirm the completion of a request and enable payment so that I can complete the ride after reaching my drop off location. | 2 | Low | Complete | Viola Shway|
 | US 01.08.01 | As a rider, I want to cancel a ride before the rider picks me up so that I have the option of withdrawal if I changed my mind. | 1 | Low | Complete | Viola Franky Shway|
