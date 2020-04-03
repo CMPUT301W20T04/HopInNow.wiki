@@ -18,7 +18,7 @@
 4. [Object-Oriented Analysis](https://github.com/CMPUT301W20T04/HopInNow/wiki/UML-Diagram)
 5. [Glossary](https://github.com/CMPUT301W20T04/HopInNow/wiki/Glossary)
 6. [Information Sources](https://github.com/CMPUT301W20T04/HopInNow/wiki/Information-Sources)
-7. [LICENCE](https://github.com/CMPUT301W20T04/HopInNow/wiki/LICENCE)
+7. [LICENCE](https://github.com/CMPUT301W20T04/HopInNow/wiki/LICENCE-and-Citations)
 
 
 
@@ -30,7 +30,7 @@
 4. [Object-Oriented Analysis](https://github.com/CMPUT301W20T04/HopInNow/blob/master/UML2.pdf)
 5. [Glossary](https://github.com/CMPUT301W20T04/HopInNow/wiki/Glossary)
 6. [Information Sources](https://github.com/CMPUT301W20T04/HopInNow/wiki/Information-Sources)
-7. [LICENCE](https://github.com/CMPUT301W20T04/HopInNow/wiki/LICENCE)
+7. [LICENCE](https://github.com/CMPUT301W20T04/HopInNow/wiki/LICENCE-and-Citations)
 
 **Project Part 4 Deliverables:**
 1. [User Stories and Product Backlog](https://github.com/CMPUT301W20T04/HopInNow/wiki/User-Stories-and-Product-Backlog)
@@ -39,5 +39,5 @@
 4. [Object-Oriented Analysis](https://github.com/CMPUT301W20T04/HopInNow/blob/master/UML3.pdf)
 5. [Glossary](https://github.com/CMPUT301W20T04/HopInNow/wiki/Glossary)
 6. [Information Sources](https://github.com/CMPUT301W20T04/HopInNow/wiki/Information-Sources)
-7. [LICENCE](https://github.com/CMPUT301W20T04/HopInNow/wiki/LICENCE)
+7. [LICENCE](https://github.com/CMPUT301W20T04/HopInNow/wiki/LICENCE-and-Citations)
 
