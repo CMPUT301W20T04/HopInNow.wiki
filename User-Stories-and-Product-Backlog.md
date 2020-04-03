@@ -12,11 +12,11 @@
 | US 01.06.01 | As a rider, I want an estimate of a fair fare to offer to drivers so that I can complete the request with reasonable offering, and I should be able to offer so that I can give gratuity if I am very satisfied with the driver. | 3 | Medium | Complete | Viola |
 | US 01.07.01 | As a rider, I want to confirm the completion of a request and enable payment so that I can complete the ride after reaching my drop off location. | 2 | Low | Complete | Viola |
 | US 01.08.01 | As a rider, I want to cancel a ride before the rider picks me up so that I have the option of withdrawal if I changed my mind. | 1 | Low | Complete | Viola Franky|
-| US 01.10.01 | As a rider, I want to see the driver's profile and ratings so that I can have an expectation for my ride and decide whether I will accept the ride offer from that particular driver. | 1 | Low | Complete | Viola Franky | 
+| US 01.10.01 | As a rider, I want to see the driver's profile and ratings so that I can have an expectation for my ride and decide whether I will accept the ride offer from that particular driver. | 1 | Low | Complete | Viola Franky Peter | 
 | US 01.11.01 | As a rider, I want to rate a driver for his/her service in stars so that I can give feedback for the driver and provide information for other riders. | 1 | Low | Complete | Viola |
 | US 02.01.01 | As a rider or driver, I want to see the status of a request that I am involved in so that I know what actions should I be taking.  | 1 | Low | Complete | Viola | 
-| US 03.01.01 | As a user, I want a profile with a unique username and my contact information so that other users can recognize or reach me. | 1 | Low | Complete |  |
-| US 03.02.01 | As a user, I want to edit the contact information in my profile so that I can update my most up-to-date information. | 1 | Low | Complete |  |
+| US 03.01.01 | As a user, I want a profile with a unique username and my contact information so that other users can recognize or reach me. | 1 | Low | Complete | Peter |
+| US 03.02.01 | As a user, I want to edit the contact information in my profile so that I can update my most up-to-date information. | 1 | Low | Complete | Peter  |
 | US 03.03.01 | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information so that I can reach the user belonging to that username. | 1 | Low | Complete | Viola |
 | US 04.01.01 | As a driver, I want to browse and search for open requests by geo-location so that I know my approximate distance to each request to help make my decision on ride offering. | 5 | High | Complete |  |
 | US 05.01.01 | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion so that I can offer my ride to a request that has a satisfying offering. | 2 | Low | Complete |  |
