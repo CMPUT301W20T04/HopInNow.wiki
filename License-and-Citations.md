@@ -45,5 +45,4 @@ SOFTWARE.
 
 7.  StackOverFlow Posted By: user2729524
     Answered By: Miguel Rodríguez
-    Link: [How to open navigation drawer on button click in main fragment?]
-(https://stackoverflow.com/questions/19442841/how-to-open-navigation-drawer-on-button-click-in-main-fragment)
+    Link: [How to open navigation drawer on button click in main fragment?](https://stackoverflow.com/questions/19442841/how-to-open-navigation-drawer-on-button-click-in-main-fragment)
