@@ -1,6 +1,5 @@
 * story point: used for estimating the difficulty/effort of implementing a given user story (follows fibonacci: 1,2,3,5,8,13,20,etc.)
 * risk level: risk of implementation error, app crashing 
-* Complete*: completed without fire base
 
 | ID | Complete User Story | Story Points | Risk Level | Completion Status | Contributed By |
 | --- | --- | --- | --- | --- | --- |
