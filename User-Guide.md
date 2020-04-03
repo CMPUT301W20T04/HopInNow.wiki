@@ -38,8 +38,6 @@ Cautions:
 There are a few actions where we really discourage.
 1.	Do not try to log out or quit the app when you have started or accepted a request.
 2.	Do not try to start a request and accept your own request. You are donating free money to us.
-3.	User cannot use the same email for rider and driver account.
-4.      Rider has to log out and log in again after the trip is finished.
 5.	We are trying our best to make this app better and we may update everyday. Thank you very much for your patience.
 
 
