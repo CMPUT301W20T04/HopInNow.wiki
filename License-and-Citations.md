@@ -46,3 +46,7 @@ SOFTWARE.
 7.  StackOverFlow Posted By: user2729524                                                                           
     Answered By: Miguel Rodríguez                                                                                     
     Link: [How to open navigation drawer on button click in main fragment?](https://stackoverflow.com/questions/19442841/how-to-open-navigation-drawer-on-button-click-in-main-fragment)
+
+8.  StackOverFlow Posted By: pteixeira                                                                          
+    Answered By: William Kinaan                                                                                   
+    Link: [Android custom Row Item for ListView](https://stackoverflow.com/questions/15832335/android-custom-row-item-for-listview)
