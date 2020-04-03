@@ -43,6 +43,6 @@ SOFTWARE.
     Answered By: Rohit Bansal  
     Link: [How to specify the size of the icon on the Marker in Google Maps V2 Android](https://stackoverflow.com/questions/35718103/how-to-specify-the-size-of-the-icon-on-the-marker-in-google-maps-v2-android)
 
-7.  StackOverFlow Posted By: user2729524
-    Answered By: Miguel Rodríguez
+7.  StackOverFlow Posted By: user2729524                                                                           
+    Answered By: Miguel Rodríguez                                                                                     
     Link: [How to open navigation drawer on button click in main fragment?](https://stackoverflow.com/questions/19442841/how-to-open-navigation-drawer-on-button-click-in-main-fragment)
