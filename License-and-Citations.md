@@ -50,3 +50,7 @@ SOFTWARE.
 8.  StackOverFlow Posted By: pteixeira                                                                          
     Answered By: William Kinaan                                                                                   
     Link: [Android custom Row Item for ListView](https://stackoverflow.com/questions/15832335/android-custom-row-item-for-listview)
+
+9.  StackOverFlow Posted By: alashow                                                                        
+    Answered By: VVB                                                                                   
+    Link: [android - listview get item view by position](https://stackoverflow.com/questions/24811536/android-listview-get-item-view-by-position)
