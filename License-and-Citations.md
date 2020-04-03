@@ -55,5 +55,5 @@ SOFTWARE.
     Answered By: VVB                                                                                   
     Link: [android - listview get item view by position](https://stackoverflow.com/questions/24811536/android-listview-get-item-view-by-position)
 
-10. Youtube Posted By: Coding in Flow
-   Link: [chronometer] (https://www.youtube.com/watch?v=RLnb4vVkftc)
+10. Youtube Posted By: Coding in Flow                                                                                 
+    Link: [chronometer](https://www.youtube.com/watch?v=RLnb4vVkftc)
